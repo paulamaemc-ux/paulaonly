@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Math Resources - LearnSpace</title>
+<style>
+  :root {
+    --dark: #0f172a;
+    --blue: #2563eb;
+    --light: #eff6ff;
+    --white: #ffffff;
+    --green: #22c55e;
+  }
+
+    * {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+  }
+
+  body {
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.7;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid #e2e8f0;
+    z-index: 10;
+  }
+  .navbar .logo {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--blue);
+    text-decoration: none;
+  }
+  .navbar .menu {
+    display: flex;
+    gap: 24px;
+  }
+  .navbar .menu a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    transition: 0.2s;
+  }
+  .navbar .menu a:hover, .navbar .menu a.active {
+    color: var(--blue);
+    border-bottom: 2px solid var(--blue);
+  }
+
+  /* HERO */
+  .page-hero {
+    background: linear-gradient(135deg, #2563eb 0%, #1e3a8a 100%);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+  }
+  .page-hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+  .page-hero p {
+    font-size: 16px;
+    opacity: 0.9;
+  }
+
+  /* CONTENT */
+  .container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+  }
+
+  .section-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  .section-sub {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 40px;
+  }
+
+  /* RESOURCE GRID */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .resource-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+  }
+  .resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(37,99,235,0.1);
+    border-color: var(--blue);
+  }
+  .resource-type {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--blue);
+    background: #dbeafe;
+    padding: 4px 10px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+  .resource-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+  .resource-card p {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 16px;
+  }
+  .btn-download {
+    background: var(--green);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+    transition: 0.2s;
+  }
+  .btn-download:hover {
+    background: #16a34a;
+  }
+
+  /* TERM SECTION */
+  .term-badge {
+    background: var(--blue);
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 20px;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 80px;
+  }
+
+  /* RESPONSIVE */
+  @media(max-width: 900px) {
+    .grid { grid-template-columns: 1fr; }
+    .navbar { padding: 16px 20px; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">LearnSpace</a>
+    <div class="menu">
+      <a href="home.html">Home</a>
+      <a href="ABOUT.html">About</a>
+      <a href="RESOURCES.html" class="active">Resources</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>📐 Math Resources</h1>
+    <p>Reviewers, formulas, and practice materials for 1st Term</p>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    
+    <div style="text-align:center;">
+      <span class="term-badge">1ST TERM • GRADE 10</span>
+    </div>
+    <h2 class="section-title">Downloadable Math Materials</h2>
+    <p class="section-sub">Everything you need to review for your Math exam</p>
+
+    <!-- Resource Grid -->
+    <div class="grid">
+      
+      <!-- Reviewer 1 -->
+      <div class="resource-card">
+        <span class="resource-type">PDF • REVIEWER</span>
+        <h3>Sets and Set Operations</h3>
+        <p>Complete notes on union, intersection, subsets, and Venn Diagrams with examples.</p>
+        <a href="files/math-sets.pdf" class="btn-download">⬇ Download PDF</a>
+      </div>
+
+      <!-- Reviewer 2 -->
+      <div class="resource-card">
+        <span class="resource-type">PDF • REVIEWER</span>
+        <h3>Integers & Rational Numbers</h3>
+        <p>Rules for operations, number line, and word problems with solutions.</p>
+        <a href="files/math-integers.pdf" class="btn-download">⬇ Download PDF</a>
+      
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - LearnSpace</title>
+<style>
+  :root {
+    --dark: #0f172a;
+    --blue: #2563eb;
+    --light: #eff6ff;
+    --white: #ffffff;
+  }
+
+    * {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+  }
+
+  body {
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.7;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid #e2e8f0;
+    z-index: 10;
+  }
+  .navbar .logo {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--blue);
+    text-decoration: none;
+  }
+  .navbar .menu {
+    display: flex;
+    gap: 24px;
+  }
+  .navbar .menu a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    transition: 0.2s;
+  }
+  .navbar .menu a:hover, .navbar .menu a.active {
+    color: var(--blue);
+    border-bottom: 2px solid var(--blue);
+  }
+
+  /* HERO */
+  .page-hero {
+    background: linear-gradient(135deg, #2563eb 0%, #1e3a8a 100%);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+  }
+  .page-hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+  .page-hero p {
+    font-size: 16px;
+    opacity: 0.9;
+  }
+
+  /* CONTENT */
+  .container {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 60px;
+  }
+  .about-text h2 {
+    font-size: 28px;
+    margin-bottom: 16px;
+    color: var(--blue);
+  }
+  .about-text p {
+    color: #475569;
+    margin-bottom: 16px;
+  }
+
+  .about-img {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 40px;
+    text-align: center;
+    font-size: 80px;
+    border: 1px solid #e2e8f0;
+  }
+
+  /* VALUES */
+  .values {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .values h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  .value-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 30px;
+  }
+  .value-card {
+    background: var(--white);
+    padding: 30px 20px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+  }
+  .value-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(37,99,235,0.1);
+  }
+  .value-card .icon { font-size: 36px; margin-bottom: 12px; }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+  }
+
+  /* RESPONSIVE */
+  @media(max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .value-grid { grid-template-columns: 1fr; }
+    .navbar { padding: 16px 20px; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">LearnSpace</a>
+    <div class="menu">
+      <a href="home.html">Home</a>
+      <a href="ABOUT.html" class="active">About</a>
+      <a href="RESOURCES.html">Resources</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>About LearnSpace</h1>
+    <p>Empowering students to learn at their own pace</p>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    
+    <!-- Mission Section -->
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>Our Mission</h2>
+        <p>LearnSpace was built with one goal: to make quality education accessible to everyone. We believe learning should be simple, engaging, and available anytime, anywhere.</p>
+        <p>Whether you're preparing for exams, learning new skills, or just curious, we’re here to guide you every step of the way.</p>
+      </div>
+      <div class="about-img">🎓</div>
+    </div>
+
+    <!-- Vision Section -->
+    <div class="about-grid">
+      <div class="about-img">🚀</div>
+      <div class="about-text">
+        <h2>Our Vision</h2>
+        <p>We envision a future where every student has the tools and confidence to succeed. A future where learning is not limited by classrooms, but powered by curiosity.</p>
+        <p>Learn Today, Succeed Tomorrow isn’t just our tagline. It’s the promise we make to every learner.</p>
+      </div>
+    </div>
+
+    <!-- Values Section -->
+    <div class="values">
+      <h2>Our Core Values</h2>
+      <p style="color:#64748b;">The principles that guide how we teach and build</p>
+      
+      <div class="value-grid">
+        <div class="value-card">
+          <div class="icon">📖</div>
+          <h3>Accessibility</h3>
+          <p>Free and easy-to-use resources for all students.</p>
+        </div>
+        <div class="value-card">
+          <div class="icon">💡</div>
+          <h3>Innovation</h3>
+          <p>Modern tools and methods to make learning fun.</p>
+        </div>
+        <div class="value-card">
+          <div class="icon">🤝</div>
+          <h3>Community</h3>
+          <p>Supporting each other and growing together.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 LearnSpace. Built for students, by students.</p>
+  </footer>
+
+</body>
+</html>

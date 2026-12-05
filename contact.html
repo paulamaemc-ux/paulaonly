@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - LearnSpace</title>
+<style>
+  :root {
+    --dark: #0f172a;
+    --blue: #2563eb;
+    --light: #eff6ff;
+    --white: #ffffff;
+    --green: #22c55e;
+  }
+
+    * {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+  }
+
+  body {
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.7;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid #e2e8f0;
+    z-index: 10;
+  }
+  .navbar .logo {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--blue);
+    text-decoration: none;
+  }
+  .navbar .menu {
+    display: flex;
+    gap: 24px;
+  }
+  .navbar .menu a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    transition: 0.2s;
+  }
+  .navbar .menu a:hover, .navbar .menu a.active {
+    color: var(--blue);
+    border-bottom: 2px solid var(--blue);
+  }
+
+  /* HERO */
+  .page-hero {
+    background: linear-gradient(135deg, #2563eb 0%, #1e3a8a 100%);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+  }
+  .page-hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  /* CONTENT */
+  .container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  /* CONTACT INFO */
+  .info-box h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: var(--blue);
+  }
+  .info-item {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+    align-items: flex-start;
+  }
+  .info-icon {
+    font-size: 24px;
+    background: #dbeafe;
+    padding: 12px;
+    border-radius: 12px;
+  }
+  .info-item p {
+    color: #475569;
+  }
+  .info-item strong {
+    display: block;
+    color: var(--dark);
+  }
+
+  /* CONTACT FORM */
+  .form-box {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+  }
+  .form-box h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: var(--blue);
+  }
+  .form-group {
+    margin-bottom: 18px;
+  }
+  .form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 14px;
+  }
+  .form-group input, 
+  .form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+  }
+  .btn-submit {
+    background: var(--blue);
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+  }
+  .btn-submit:hover {
+    background: #1e40af;
+  }
+
+  .success-msg {
+    display: none;
+    background: #dcfce7;
+    color: var(--green);
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+  }
+
+  /* RESPONSIVE */
+  @media(max-width: 900px) {
+    .container { grid-template-columns: 1fr; }
+    .navbar { padding: 16px 20px; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="home.html" class="logo">LearnSpace</a>
+    <div class="menu">
+      <a href="home.html">Home</a>
+      <a href="ABOUT.html">About</a>
+      <a href="RESOURCES.html">Resources</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1>Contact Us</h1>
+    <p>Have questions? We’re here to help you learn!</p>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    
+    <!-- Contact Info -->
+    <div class="info-box">
+      <h2>Get in Touch</h2>
+      
+      <div class="info-item">
+        <div class="info-icon">📧</div>
+        <div>
+          <strong>Email Us</strong>
+          <p>paulamaemc@gmail.com</p>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">📱</div>
+        <div>
+          <strong>Call Us</strong>
+          <p>+63 9086818095</p>
+        </div>
+
+
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div>
+          <strong>Visit Us</strong>
+          <p>Parañaque City, Metro Manila, Philippines</p>
+        </div>
+
+
+    <!-- Contact Form -->
+    <div class="form-box">
+      <h2>Send us a Message</h2>
+      <div class="success-msg" id="successMsg">✅ Message sent! We’ll reply within 24 hours.</div>
+      
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Juan Dela Cruz" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@email.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Math Reviewer Question" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Type your message here..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>
